@@ -1,0 +1,49 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /home/anastasia/venv-ardupilot/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/anastasia/projects/kursova
+plugins: launch-testing-ros-0.26.13, ament-lint-0.17.5, launch-testing-3.4.13, ament-pep257-0.17.5, ament-flake8-0.17.5, ament-copyright-0.17.5, ament-xmllint-0.17.5, cov-4.1.0, colcon-core-0.21.3
+collecting ... collected 28 items
+
+tests/test_core.py::test_enu_to_ned PASSED                               [  3%]
+tests/test_core.py::test_ned_to_enu PASSED                               [  7%]
+tests/test_core.py::test_velocity_limit PASSED                           [ 10%]
+tests/test_core.py::test_velocity_near_target PASSED                     [ 14%]
+tests/test_core.py::test_velocity_at_target PASSED                       [ 17%]
+tests/test_core.py::test_map_velocity PASSED                             [ 21%]
+tests/test_core.py::test_rotated_velocity PASSED                         [ 25%]
+tests/test_core.py::test_world_to_cell PASSED                            [ 28%]
+tests/test_core.py::test_cell_to_world PASSED                            [ 32%]
+tests/test_core.py::test_map_bounds PASSED                               [ 35%]
+tests/test_core.py::test_map_expansion PASSED                            [ 39%]
+tests/test_core.py::test_route_r02 PASSED                                [ 42%]
+tests/test_core.py::test_relative_route PASSED                           [ 46%]
+tests/test_planner.py::test_straight_path PASSED                         [ 50%]
+tests/test_planner.py::test_diagonal_path PASSED                         [ 53%]
+tests/test_planner.py::test_invalid_start PASSED                         [ 57%]
+tests/test_planner.py::test_invalid_goal PASSED                          [ 60%]
+tests/test_planner.py::test_occupied_goal PASSED                         [ 64%]
+tests/test_planner.py::test_no_path PASSED                               [ 67%]
+tests/test_planner.py::test_safe_distance PASSED                         [ 71%]
+tests/test_planner.py::test_unknown_cost PASSED                          [ 75%]
+tests/test_planner.py::test_proximity_cost PASSED                        [ 78%]
+tests/test_planner.py::test_corner_cutting PASSED                        [ 82%]
+tests/test_planner.py::test_line_collision PASSED                        [ 85%]
+tests/test_planner.py::test_free_line PASSED                             [ 89%]
+tests/test_planner.py::test_smoothing PASSED                             [ 92%]
+tests/test_planner.py::test_short_path PASSED                            [ 96%]
+tests/test_planner.py::test_same_start_goal PASSED                       [100%]
+
+---------- coverage: platform linux, python 3.12.3-final-0 -----------
+Name                 Stmts   Miss  Cover   Missing
+--------------------------------------------------
+src/coordinates.py      19      0   100%
+src/dijkstra.py        119      5    96%   128, 157, 175, 193, 241
+src/map_utils.py        27      0   100%
+src/route.py             3      0   100%
+--------------------------------------------------
+TOTAL                  168      5    97%
+Coverage HTML written to dir htmlcov
+
+
+============================== 28 passed in 2.18s ==============================

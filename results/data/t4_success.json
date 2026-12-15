@@ -1,0 +1,274 @@
+{
+    "variant": 30,
+    "route": "R02",
+    "planner": "dijkstra",
+    "tolerance_m": 0.2,
+    "safe_distance_m": 0.8,
+    "max_speed_m_s": 0.7,
+    "origin": [
+        -3.9383045406807636e-12,
+        2.573308782284006e-10
+    ],
+    "success": true,
+    "landing_confirmed": true,
+    "error": null,
+    "mission_time_real_s": 1401.1461791710003,
+    "mission_time_sim_s": 248.489,
+    "actual_distance_m": 34.595992159374,
+    "minimum_lidar_m": 0.841322660446167,
+    "waypoints": [
+        {
+            "point": 1,
+            "target": [
+                -5.200000000003938,
+                0.10000000025733088
+            ],
+            "error_m": 0.19750170399324823,
+            "replans": 0
+        },
+        {
+            "point": 2,
+            "target": [
+                -7.800000000003938,
+                -0.7999999997426692
+            ],
+            "error_m": 0.15794267054251537,
+            "replans": 2
+        },
+        {
+            "point": 3,
+            "target": [
+                -8.200000000003937,
+                0.4000000002573309
+            ],
+            "error_m": 0.08880951384286373,
+            "replans": 0
+        },
+        {
+            "point": 4,
+            "target": [
+                -5.800000000003938,
+                1.100000000257331
+            ],
+            "error_m": 0.1819095601555543,
+            "replans": 0
+        },
+        {
+            "point": 5,
+            "target": [
+                -4.000000000003938,
+                -0.19999999974266913
+            ],
+            "error_m": 0.19377317380393552,
+            "replans": 0
+        }
+    ],
+    "planning": [
+        {
+            "start": [
+                0.005855040609232127,
+                0.0018926657482001474
+            ],
+            "goal": [
+                -5.200000000003938,
+                0.10000000025733088
+            ],
+            "planned_length_m": 6.077893557100251,
+            "planning_time_ms": 1229.9021880003238,
+            "expanded_cells": 56726,
+            "original_points": 105,
+            "diagonal_steps": 50,
+            "orthogonal_steps": 54,
+            "smoothed_points": 11,
+            "turns_after_smoothing": 9
+        },
+        {
+            "start": [
+                -5.063671116062628,
+                -0.04290331840096144
+            ],
+            "goal": [
+                -7.800000000003938,
+                -0.7999999997426692
+            ],
+            "planned_length_m": 6.701023046251429,
+            "planning_time_ms": 605.7924500000809,
+            "expanded_cells": 23684,
+            "original_points": 122,
+            "diagonal_steps": 41,
+            "orthogonal_steps": 80,
+            "smoothed_points": 15,
+            "turns_after_smoothing": 13
+        },
+        {
+            "start": [
+                -5.537030691151242,
+                1.5035868976025184
+            ],
+            "goal": [
+                -7.800000000003938,
+                -0.7999999997426692
+            ],
+            "planned_length_m": 8.434091790607683,
+            "planning_time_ms": 631.8386409998311,
+            "expanded_cells": 26600,
+            "original_points": 154,
+            "diagonal_steps": 52,
+            "orthogonal_steps": 101,
+            "smoothed_points": 18,
+            "turns_after_smoothing": 16
+        },
+        {
+            "start": [
+                -7.318818744174879,
+                3.022444515644569
+            ],
+            "goal": [
+                -7.800000000003938,
+                -0.7999999997426692
+            ],
+            "planned_length_m": 4.562526037933468,
+            "planning_time_ms": 510.386083999947,
+            "expanded_cells": 11497,
+            "original_points": 86,
+            "diagonal_steps": 21,
+            "orthogonal_steps": 64,
+            "smoothed_points": 11,
+            "turns_after_smoothing": 9
+        },
+        {
+            "start": [
+                -7.904547816060867,
+                -0.6816123258241902
+            ],
+            "goal": [
+                -8.200000000003937,
+                0.4000000002573309
+            ],
+            "planned_length_m": 1.288998012963069,
+            "planning_time_ms": 75.11079100004281,
+            "expanded_cells": 605,
+            "original_points": 25,
+            "diagonal_steps": 5,
+            "orthogonal_steps": 19,
+            "smoothed_points": 5,
+            "turns_after_smoothing": 3
+        },
+        {
+            "start": [
+                -8.24397880642374,
+                0.32284435020566393
+            ],
+            "goal": [
+                -5.800000000003938,
+                1.100000000257331
+            ],
+            "planned_length_m": 8.702884907304039,
+            "planning_time_ms": 640.8346889998029,
+            "expanded_cells": 16969,
+            "original_points": 160,
+            "diagonal_steps": 45,
+            "orthogonal_steps": 114,
+            "smoothed_points": 21,
+            "turns_after_smoothing": 19
+        },
+        {
+            "start": [
+                -5.625499185552954,
+                1.0486136807556343
+            ],
+            "goal": [
+                -4.000000000003938,
+                -0.19999999974266913
+            ],
+            "planned_length_m": 2.1499524265158256,
+            "planning_time_ms": 183.81541599956108,
+            "expanded_cells": 3855,
+            "original_points": 34,
+            "diagonal_steps": 25,
+            "orthogonal_steps": 8,
+            "smoothed_points": 5,
+            "turns_after_smoothing": 3
+        }
+    ],
+    "total_planned_length_m": 37.91736977867576,
+    "total_planning_time_ms": 3877.6802589995896,
+    "total_expanded_cells": 139936,
+    "total_replans": 2,
+    "dynamic_enabled": true,
+    "dynamic_obstacle": {
+        "x": -6.5080182781946645,
+        "y": 2.188476130359988,
+        "z": 2.5,
+        "waypoint": 2,
+        "simulation_time_s": 93.1,
+        "drone_position": [
+            -5.063671116062628,
+            -0.04290331840096144
+        ],
+        "original_path": [
+            [
+                -5.044480229453297,
+                -0.04831500861457627
+            ],
+            [
+                -5.444480235413762,
+                1.4016850129921075
+            ],
+            [
+                -5.544480236903878,
+                1.5016850144822236
+            ],
+            [
+                -5.694480239139052,
+                1.6516850167173978
+            ],
+            [
+                -5.894480242119284,
+                1.85168501969763
+            ],
+            [
+                -5.9944802436094005,
+                1.9516850211877461
+            ],
+            [
+                -6.444480250314923,
+                2.1016850234229203
+            ],
+            [
+                -7.194480261490794,
+                2.0516850226778622
+            ],
+            [
+                -7.7444802696864325,
+                1.5016850144822236
+            ],
+            [
+                -7.794480270431491,
+                1.3516850122470494
+            ],
+            [
+                -7.794480270431491,
+                1.3016850115019913
+            ],
+            [
+                -7.894480271921607,
+                1.2016850100118752
+            ],
+            [
+                -7.944480272666665,
+                0.8516850047964688
+            ],
+            [
+                -7.944480272666665,
+                -0.648315017555273
+            ],
+            [
+                -7.794480270431491,
+                -0.7983150197904472
+            ]
+        ],
+        "replans_before_spawn": 0,
+        "replans_after_spawn": 2
+    }
+}

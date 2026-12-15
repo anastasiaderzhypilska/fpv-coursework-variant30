@@ -1,0 +1,21 @@
+variant: 30
+route: R02
+planner: dijkstra
+connectivity: 8
+safe_distance: 0.8
+max_speed: 0.7
+tolerance: 0.2
+flight_height: 3.0
+
+waypoints:
+  - [5.2, -0.1]
+  - [7.8, 0.8]
+  - [8.2, -0.4]
+  - [5.8, -1.1]
+  - [4.0, 0.2]
+
+experiments:
+  tolerance: [0.1, 0.2, 0.4]
+
+replan_timeout: 60.0
+replan_interval: 2.0

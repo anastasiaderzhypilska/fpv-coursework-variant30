@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+PyYAML==6.0.3
+pymavlink==2.4.50
+matplotlib==3.11.2
+pytest==7.4.4
+pytest-cov==4.1.0
